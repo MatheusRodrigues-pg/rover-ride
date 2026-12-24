@@ -6,6 +6,7 @@
   "author": "Matheus Assis <matheuss.i@outlook.com>",
   "license": "MIT",
   "devDependencies": {
+    "@playwright/mcp": "^0.0.88",
     "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12"
   },

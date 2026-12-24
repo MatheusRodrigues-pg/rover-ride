@@ -2,6 +2,14 @@
 # yarn lockfile v1
 
 
+"@playwright/mcp@^0.0.88":
+  version "0.0.88"
+  resolved "https://registry.yarnpkg.com/@playwright/mcp/-/mcp-0.0.88.tgz#c4ab7ed0a9c3c3e06b70399d2937ce0154069db6"
+  integrity sha512-NvUihuqaANa3zfMz3wS5NmbqfgH+ZPEYOkdydz6fIeQaKXgzIZrxEE9tSjUl3JPeuLVwbo0s5LLPWPEDGjz3qQ==
+  dependencies:
+    playwright "1.67.0-alpha-2026-12-17"
+    playwright-core "1.67.0-alpha-2026-12-17"
+
 "@playwright/test@^1.66.1":
   version "1.66.1"
   resolved "https://registry.yarnpkg.com/@playwright/test/-/test-1.66.1.tgz#c82bbc7d2e377c35086a4bf6ef65b9d76048e6b2"
@@ -21,12 +29,24 @@ playwright-core@1.66.1:
   resolved "https://registry.yarnpkg.com/playwright-core/-/playwright-core-1.66.1.tgz#4517860d083771a4db40385c87cdf79653671a97"
   integrity sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg==
 
+playwright-core@1.67.0-alpha-2026-12-17:
+  version "1.67.0-alpha-2026-12-17"
+  resolved "https://registry.yarnpkg.com/playwright-core/-/playwright-core-1.67.0-alpha-2026-12-17.tgz#e7a317ea288a0dd00dc78a8c3100eb87e305db99"
+  integrity sha512-LymChEMSLzy078m76/4pJppfkzZvLmxzh/B0HGxWD/c5sKZgFidW+FWrKTZLhgws1l+83xIWSbbBuKeoZ9bzgA==
+
 playwright@1.66.1:
   version "1.66.1"
   resolved "https://registry.yarnpkg.com/playwright/-/playwright-1.66.1.tgz#600bf92f7a15438315f75430575968a6005de125"
   integrity sha512-dc9JMi1mUPTn0lNKkxLZQBFbFV3pU2xJjjCKx6mNi20ipII36WjWGsf+Yh/J7HrL5dxl4QtR3G892K/FLabMPw==
   dependencies:
     playwright-core "1.66.1"
+
+playwright@1.67.0-alpha-2026-12-17:
+  version "1.67.0-alpha-2026-12-17"
+  resolved "https://registry.yarnpkg.com/playwright/-/playwright-1.67.0-alpha-2026-12-17.tgz#e25f31d960b0d12e5dbd2fe7a40f9c5e65be91ad"
+  integrity sha512-jj00ij7YPDBogv8AoxQwwf88fpXatfeDM/BJ3D7u+9i9/jQzvKJVvdqh7a8O7yQqmS2YpthvQRnwX2NPIKaYng==
+  dependencies:
+    playwright-core "1.67.0-alpha-2026-12-17"
 
 undici-types@~8.9.0:
   version "8.9.0"

@@ -26,12 +26,6 @@
 | br12345 | passaporte sem diferenciar maiúsculas/minúsculas |
 | "  BR12345  " | passaporte com espaços nas extremidades |
 
-**Cenário:** Priorizar o código da reserva quando o termo corresponder tanto a um código quanto a um passaporte  
-*Regra de origem: Seção 4.2*  
-**Dado** que existe uma reserva confirmada A com código "ABC12345"  
-**E** existe outra reserva confirmada B com passaporte "ABC12345"  
-**Quando** eu consulto a reserva informando "abc12345"  
-**Então** o sistema apresenta o recibo da reserva A
 
 ## Exceções e casos limite
 
@@ -57,13 +51,3 @@
 | BR123 | correspondência parcial de passaporte |
 | RR-8888 | código de reserva cancelada |
 | BR99999 | passaporte de reserva cancelada |
-
-## Rastreabilidade
-
-| Regra | Cenários |
-|---|---|
-| RF-32, RF-34, RF-35, RF-36, RF-38 | Localizar reserva confirmada por correspondência exata... |
-| Seção 4.2 (prioridade) | Priorizar o código da reserva quando o termo corresponder tanto a um código quanto a um passaporte |
-| RF-33 | Exigir preenchimento do termo antes de consultar |
-| RF-34, RF-35, RF-37 | Não localizar reserva quando não houver correspondência exata confirmada |
-| Termo só com espaços, forma de bloqueio do RF-33 e timeout em "Sua reserva" | Lacunas registradas (ver P7 e P13 em `README.md`) |
