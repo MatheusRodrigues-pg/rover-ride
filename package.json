@@ -1,0 +1,13 @@
+{
+  "name": "rover-ride",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "https://github.com/MatheusRodrigues-pg/rover-ride.git",
+  "author": "Matheus Assis <matheuss.i@outlook.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  },
+  "scripts": {}
+}
