@@ -36,19 +36,6 @@
 
 ## Exceções e casos limite
 
-**Esquema do Cenário:** Assumir 1 diária como escolha inicial quando nenhuma opção válida tiver sido definida (valores-limite fora da faixa)  
-*Regra de origem: RF-12, Seção 4.2*  
-**Dado** que o rover "Lunar Explorer" está disponível com diária de 100,00 USD  
-**Quando** eu acesso a escolha de diárias com a opção inválida <diarias_invalida>  
-**Então** o sistema considera 1 diária como escolha inicial com total de 100,00 USD
-
-**Exemplos:**
-
-| diarias_invalida | fronteira |
-|---|---|
-| 0 | logo abaixo do mínimo |
-| 4 | logo acima do máximo |
-
 **Cenário:** Impedir continuação quando o rover não existir ou não estiver mais disponível  
 *Regra de origem: RF-15*  
 **Dado** que um rover deixou de estar disponível ou não existe mais no sistema  
@@ -68,7 +55,7 @@
 
 | Regra | Cenários |
 |---|---|
-| RF-10, RF-12 | Apresentar detalhes do rover com 1 diária como escolha inicial; Assumir 1 diária... (0 e 4 diárias) |
+| RF-10, RF-12 | Apresentar detalhes do rover com 1 diária como escolha inicial |
 | RF-11, RF-13, Seções 4.1 e 4.2 | Calcular e atualizar o resumo financeiro para os valores válidos de diárias |
 | RF-14 | Permitir retornar ao catálogo antes de informar os dados; Atualizar o resumo ao voltar... (hipótese) |
 | RF-15 | Impedir continuação quando o rover não existir ou não estiver mais disponível |

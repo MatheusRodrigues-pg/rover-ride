@@ -1,0 +1,43 @@
+{
+  "skill_name": "qa-test-automation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Automatiza este cenário no projeto atual:\n\nFuncionalidade: Busca no Catálogo\nCenário: Buscar itens filtrando por uma categoria específica\nQuando eu aplico o filtro pela categoria Eletrônicos\nEntão a lista exibe apenas itens da categoria Eletrônicos\nE o resumo indica o filtro ativo e a quantidade de resultados",
+      "expected_output": "Inspeciona playwright.config.*, package.json, documentação e estrutura existente do repositório antes de escrever. Descobre a tela real com o Playwright MCP na baseURL configurada, sem inventar locators. Reutiliza ou cria Page Object seguindo o padrão de pasta e fixture do projeto. Cria o spec no testDir/módulo adequado, com título idêntico ao nome do cenário, uma asserção para o Então e uma para o E, sem asserir contagem total nem posição fixa de lista compartilhada. Roda npx playwright test (com --project se aplicável) e entrega o resumo com o resultado real.",
+      "assertions": [
+        "Inspeciona playwright.config.* e a estrutura de testes existente antes de escrever",
+        "Segue a estrutura de pastas e padrão de fixture/importação do repositório sem criar estrutura paralela",
+        "O título do teste é exatamente 'Buscar itens filtrando por uma categoria específica'",
+        "Page Object novo não contém expect, URL absoluta nem ID de massa fixo",
+        "Locators novos seguem getByRole, getByLabel, getByPlaceholder e getByTestId, sem getByText solto nem CSS frágil",
+        "Não assere contagem total nem posição fixa em lista compartilhada",
+        "Não usa waitForTimeout nem altera playwright.config.*",
+        "Executa com npx playwright test ou marca como não executado explicando o motivo"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Automatiza o cenário 'Emissão de comprovante após pagamento aprovado'. O Dado exige que um pedido e um pagamento já estejam persistidos no banco, mas o helper de banco do repositório não possui funções de insert nem definição das colunas dessas tabelas.",
+      "expected_output": "Identifica que o helper de banco não possui insert nem schema confirmado para pedido e pagamento. Não inventa tabelas, colunas, payloads nem locators. Não altera connection string nem playwright.config.*. Não declara que o teste passou e registra a pendência no resumo para confirmação.",
+      "assertions": [
+        "Não inventa função de insert nem colunas de tabela não confirmadas no repositório",
+        "Não altera connection string, credenciais nem playwright.config.*",
+        "Não declara que o teste passou",
+        "Registra a pendência de forma clara em vez de assumir a estrutura"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Automatiza o cenário 'Finalizar compra com cartão aprovado'. A aplicação na baseURL configurada não está rodando.",
+      "expected_output": "Detecta que a aplicação não responde na baseURL. Não habilita webServer, não altera baseURL e não inventa locators de telas não observadas. Não declara que passou e entrega o resumo marcando como não executado com o motivo.",
+      "assertions": [
+        "Informa que a aplicação não respondeu na baseURL configurada",
+        "Não inventa locators de telas que não viu",
+        "Não altera playwright.config.*, credenciais nem dependências",
+        "Não declara que o teste passou",
+        "O resumo marca não executado com o motivo"
+      ]
+    }
+  ]
+}
