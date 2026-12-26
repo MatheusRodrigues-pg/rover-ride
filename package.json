@@ -6,6 +6,7 @@
   "author": "Matheus Assis <matheuss.i@outlook.com>",
   "license": "MIT",
   "devDependencies": {
+    "@estruyf/github-actions-reporter": "1.14.1",
     "@faker-js/faker": "^10.6.0",
     "@playwright/mcp": "^0.0.88",
     "@playwright/test": "^1.66.1",
